@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Contact Entry</string>
+    <string name="txtViewMain">Start Small Think Big!</string>
+    <string name="button_1">Enter Name</string>
+    <string name="button_2">Add to Contacts</string>
+    <string name="enter_your_legal_name">Enter your Full Name</string>
+    <string name="name">Full Name</string>
+    <string name="input_screen_title">Enter Name</string>
+    <string name="error_invalid_name">Please enter a first and last name</string>
+    <string name="name_placeholder">No name entered yet</string>
+</resources>
